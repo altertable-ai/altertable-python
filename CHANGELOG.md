@@ -12,6 +12,13 @@
 
 * deprecate the `environment` argument; the API key selects the environment and `environment` is no longer sent
 
+## [0.3.1](https://github.com/altertable-ai/altertable-python/compare/altertable-v0.3.0...altertable-v0.3.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** refresh compatible Python security dependencies ([#17](https://github.com/altertable-ai/altertable-python/issues/17)) ([d81084c](https://github.com/altertable-ai/altertable-python/commit/d81084cc241ea53157f0f6bd2e0be17b682e7173))
+
 ## [0.3.0](https://github.com/altertable-ai/altertable-python/compare/altertable-v0.2.0...altertable-v0.3.0) (2026-11-09)
 
 
