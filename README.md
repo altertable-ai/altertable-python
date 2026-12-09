@@ -72,6 +72,10 @@ audience = Altertable("your_api_key", mode="audience")
 audience.track("docs_opened", options={"properties": {"page": "install"}})
 ```
 
+Audience collection follows client specs v0.14.0. As a server SDK, it preserves
+caller properties (including URLs) without browser/mobile context rewriting;
+server transport behavior is unchanged.
+
 Mode is fixed for each client. Audience events contain only `mode`, `event`,
 `timestamp`, and `properties`, including in batches; `identify()` and `alias()`
 return `None` without sending a request. Product clients drop any top-level

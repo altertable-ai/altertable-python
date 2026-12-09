@@ -10,6 +10,8 @@
 
 ### Changed
 
+* Pin client specs v0.14.0 and verify the existing audience and environment-deprecation implementation against its server fixtures.
+
 * deprecate the `environment` argument; the API key selects the environment and `environment` is no longer sent
 
 ## [0.3.0](https://github.com/altertable-ai/altertable-python/compare/altertable-v0.2.0...altertable-v0.3.0) (2026-11-09)
